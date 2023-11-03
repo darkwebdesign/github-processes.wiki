@@ -1,5 +1,6 @@
+`.codeclimate.yml`
+
 ```yaml
-# .codeclimate.yml
 engines:
     duplication:
         enabled: true
