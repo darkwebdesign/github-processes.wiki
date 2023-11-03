@@ -1,8 +1,8 @@
 ### Templates
 
-* [Travis CI (PHP)](https://github.com/darkwebdesign/github-processes/wiki/Template:-Travis-CI-(PHP))
-* [Code Climate (PHP)](https://github.com/darkwebdesign/github-processes/wiki/Template:-Code-Climate-(PHP))
-
+* [Travis CI](https://github.com/darkwebdesign/github-processes/wiki/Template:-Travis-CI)
+* [Code Climate](https://github.com/darkwebdesign/github-processes/wiki/Template:-Code-Climate)
+* [Git Ignore](https://github.com/darkwebdesign/github-processes/wiki/Templates:-Git-Ignore)
 
 ### Other
 
