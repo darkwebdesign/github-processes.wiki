@@ -1,1 +1,1 @@
-# GitHub processes
+This wiki describes the GitHub processes that DarkWeb Design uses in its repositories.
