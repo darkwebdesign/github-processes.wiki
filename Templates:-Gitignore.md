@@ -1,9 +1,0 @@
-`.gitignore`
-
-```gitignore
-/.idea/
-/.phpunit.result.cache
-/build/
-/composer.lock
-/vendor/
-```
