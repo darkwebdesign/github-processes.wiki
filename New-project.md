@@ -13,6 +13,6 @@
 
 ### Enable GitHub Pages
 
-1. Configure Pages (_GitHub: Repository settings » Pages_)
+1. Configure Pages (_GitHub: Repository settings » Pages » Build and deployment_)
    * Source: `Deploy from branch`
    * Branch: `main` `/docs`
