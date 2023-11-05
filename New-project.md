@@ -1,8 +1,8 @@
 ### Creating repository
 
 1. Create GitHub repository [![](assets/images/link.gif)](https://github.com/organizations/darkwebdesign/repositories/new)
-   * Repository name: `<repository-name>`
-   * Description: `<Description>`
+   * Repository name: `[repository-name]`
+   * Description: `[Description]`
 
 ### Initializing repository
 
