@@ -36,6 +36,6 @@
 
 * https://packagist.org/about#how-to-update-packages
 
-### Other
+### Shields.io
 
 * https://shields.io/
