@@ -29,6 +29,6 @@
    * ![](https://dummyimage.com/16x16/fbefff/fbefff.png) **Closed**: Issues in this lane are closed and will be released in any of the next releases.
 4. Configure workflows:
    * **Item added to project** → Status: Backlog
-   * **Item reopened → Status: Backlog
+   * **Item reopened** → Status: Backlog
    * **Item closed** → Status: Closed
    * **Pull request merged** → Status: Closed
