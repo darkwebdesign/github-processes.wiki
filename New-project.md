@@ -37,3 +37,5 @@
    * Assignees
    * Status
    * Milestone
+6. Configure slicing (_GitHub: Project view settings » Configuration » Slice by_):
+   * Milestone
