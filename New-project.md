@@ -37,4 +37,3 @@
    * Assignees
    * Status
    * Milestone
-   * Labels
