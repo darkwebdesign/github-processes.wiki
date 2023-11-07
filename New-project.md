@@ -22,8 +22,8 @@
 1. Create project board
 2. Make board publicly visible (_GitHub: Project settings » Danger zone » Visibility_)
 3. Configure columns:
-   * ![](https://dummyimage.com/16x16/ddf4ff/ddf4ff.png) **Backlog**: Issues in this lane are scheduled for any of the upcoming releases, but not yet ready to be picked up.
-   * ![](https://dummyimage.com/16x16/dafbe1/dafbe1.png) **Ready**: Issues in this lane are ready to be picked up.
-   * ![](https://dummyimage.com/16x16/fff8c5/fff8c5.png) **In Progress**: Issues in this lane are in progress.
-   * ![](https://dummyimage.com/16x16/ffebe9/ffebe9.png) **In Test**: Issues in this lane are being tested.
-   * ![](https://dummyimage.com/16x16/fbefff/fbefff.png) **Closed**: Issues in this lane are closed and will be released in any of the next releases.
+   * ![Blue](https://dummyimage.com/16x16/ddf4ff/ddf4ff.png) **Backlog**: Issues in this lane are scheduled for any of the upcoming releases, but not yet ready to be picked up.
+   * ![Green](https://dummyimage.com/16x16/dafbe1/dafbe1.png) **Ready**: Issues in this lane are ready to be picked up.
+   * ![Yellow](https://dummyimage.com/16x16/fff8c5/fff8c5.png) **In Progress**: Issues in this lane are in progress.
+   * ![Red](https://dummyimage.com/16x16/ffebe9/ffebe9.png) **In Test**: Issues in this lane are being tested.
+   * ![Purple](https://dummyimage.com/16x16/fbefff/fbefff.png) **Closed**: Issues in this lane are closed and will be released in any of the next releases.
