@@ -27,3 +27,6 @@
    * ![](https://dummyimage.com/16x16/fff8c5/fff8c5.png) **In Progress**: Issues in this lane are in progress.
    * ![](https://dummyimage.com/16x16/ffebe9/ffebe9.png) **In Test**: Issues in this lane are being tested.
    * ![](https://dummyimage.com/16x16/fbefff/fbefff.png) **Closed**: Issues in this lane are closed and will be released in any of the next releases.
+4. Configure workflows:
+   * Item closed: Status closed
+   * Pull request merged: Status closed
