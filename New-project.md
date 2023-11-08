@@ -32,10 +32,5 @@
    * **Item reopened** → Status: Backlog
    * **Item closed** → Status: Closed
    * **Pull request merged** → Status: Closed
-5. Configure fields (_GitHub: Project view settings » Configuration » Fields_):
-   * Title
-   * Assignees
-   * Status
-   * Milestone
-6. Configure slicing (_GitHub: Project view settings » Configuration » Slice by_):
-   * Milestone
+5. Add field _Milestone_ (_GitHub: Project view settings » Configuration » Fields_):
+6. Set slice to _Milestone_ (_GitHub: Project view settings » Configuration » Slice by_):
