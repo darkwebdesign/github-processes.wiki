@@ -22,7 +22,7 @@
 8. Repeat step 3-7 for more issues
 9. Create release
 
-Patch version (e.g. 3.1.1)
+### Patch version (e.g. 3.1.1)
 
 1. Create a new release milestone
 2. Create a new `<version>-issue-<issue>` branch from the `<version>` branch
