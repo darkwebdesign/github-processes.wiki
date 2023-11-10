@@ -30,6 +30,8 @@
 1. Configure Pages (_GitHub: Repository settings » Code and automation » Pages_)
    * Source: `Deploy from branch`
    * Branch: `main` `/docs`
+2. Add default files from templates [![](assets/images/link.gif)](https://github.com/darkwebdesign/github-processes/tree/main/templates)
+3. Push changes to _main_
 
 ### Project Board
 
