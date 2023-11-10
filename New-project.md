@@ -11,9 +11,23 @@
 3. Add default files from templates [![](assets/images/link.gif)](https://github.com/darkwebdesign/github-processes/tree/main/templates)
 4. Push changes to _main_
 
-### Enable GitHub Pages
+### Branch restrictions
 
-1. Configure Pages (_GitHub: Repository settings » Pages » Build and deployment_)
+1. Configure branch restrictions for _main_ (_GitHub: Repository settings » Code and automation » Branches_)
+   * Branch name pattern: `main`
+   * Protect matching branches:
+     * [x] Lock branch
+1. Configure branch restrictions for release branches (_GitHub: Repository settings » Code and automation » Branches_)
+   * Branch name pattern: `[0-9].[0-9]`
+   * Protect matching branches:
+     * [x] Require a pull request before merging
+     * [x] Require signed commits
+     * [x] Lock branch
+     * [x] Do not allow bypassing the above settings
+
+### Documentation
+
+1. Configure Pages (_GitHub: Repository settings » Code and automation » Pages_)
    * Source: `Deploy from branch`
    * Branch: `main` `/docs`
 
