@@ -21,7 +21,6 @@
    * Branch name pattern: `[0-9].[0-9]`
    * Protect matching branches:
      * [x] Require a pull request before merging
-     * [x] Require signed commits
      * [x] Lock branch
      * [x] Do not allow bypassing the above settings
 
